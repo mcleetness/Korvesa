@@ -1,13 +1,13 @@
 {
   "format": "korvesa-base-pack@1",
   "source": "40kdc-data",
-  "libVersion": "1.5.3",
-  "commit": "fd1035a4e2ac7330835010e660bdd7216bfa3fd9",
-  "commitDate": "2026-11-24T15:28:41-05:00",
+  "libVersion": "1.5.4",
+  "commit": "4f06f681b98e235f45cd4dd59ef3732c48f731d9",
+  "commitDate": "2026-12-01T13:20:58-05:00",
   "edition": "11th",
   "latestDataslate": "2026-10-14",
   "latestDataslateLabel": "Munitorum Field Manual data_version 995 (Codex: Adeptus Custodes; errata to 14 October 2026)",
-  "builtAt": "2026-11-26T01:20:14.571Z",
+  "builtAt": "2026-12-02T19:55:32.443Z",
   "counts": {
     "units": 1120,
     "targetProfiles": 11,
@@ -23,7 +23,7 @@
     "enhancements": 890,
     "leaderAttachments": 291,
     "unitCompositions": 1120,
-    "wargearOptions": 1258,
+    "wargearOptions": 1259,
     "wargear": 253,
     "gameVersions": 5,
     "missions": 25,
@@ -50,7 +50,7 @@
       "enhancements": 890,
       "leaderAttachments": 283,
       "unitCompositions": 1120,
-      "wargearOptions": 1258,
+      "wargearOptions": 1259,
       "wargear": 166,
       "keywordChoiceGroups": 5,
       "hullShapes": 54
@@ -89,6 +89,6 @@
       "gameVersions": 5
     }
   },
-  "contentHash": "1a378fff2f5159",
-  "packId": "11th/2026-10-14/1a378fff2f"
+  "contentHash": "1741fb87f88a6c",
+  "packId": "11th/2026-10-14/1741fb87f8"
 }
