@@ -1,13 +1,13 @@
 {
   "format": "korvesa-base-pack@1",
   "source": "40kdc-data",
-  "libVersion": "1.5.4",
-  "commit": "4f06f681b98e235f45cd4dd59ef3732c48f731d9",
-  "commitDate": "2026-12-01T13:20:58-05:00",
+  "libVersion": "1.5.5",
+  "commit": "468bce2cdd46bacd5478290dea261376bae97fef",
+  "commitDate": "2026-12-08T15:38:17Z",
   "edition": "11th",
   "latestDataslate": "2026-10-14",
   "latestDataslateLabel": "Munitorum Field Manual data_version 995 (Codex: Adeptus Custodes; errata to 14 October 2026)",
-  "builtAt": "2026-12-02T19:55:32.443Z",
+  "builtAt": "2026-12-09T04:28:19.835Z",
   "counts": {
     "units": 1120,
     "targetProfiles": 11,
@@ -89,6 +89,6 @@
       "gameVersions": 5
     }
   },
-  "contentHash": "1741fb87f88a6c",
-  "packId": "11th/2026-10-14/1741fb87f8"
+  "contentHash": "13ca6fae9f2c46",
+  "packId": "11th/2026-10-14/13ca6fae9f"
 }
